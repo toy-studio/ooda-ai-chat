@@ -1,0 +1,21 @@
+{
+  "name": "AI Chat",
+  "description": "A ChatGPT-style published-static app that calls OpenAI through ooda's secret-injecting proxy — the API key never reaches the browser.",
+  "secrets": [
+    {
+      "key": "PROXY_OPENAI_URL",
+      "kind": "env",
+      "scope": "site",
+      "description": "OpenAI API base URL (public config for the proxy).",
+      "default": "https://api.openai.com"
+    },
+    {
+      "key": "PROXY_OPENAI_KEY",
+      "kind": "secret",
+      "scope": "site",
+      "required": true,
+      "description": "Your OpenAI API key — kept server-side by the ooda proxy, never sent to the browser.",
+      "example": "sk-..."
+    }
+  ]
+}
